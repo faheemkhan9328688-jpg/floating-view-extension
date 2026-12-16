@@ -48,6 +48,8 @@ import com.google.appinventor.components.runtime.util.YailList;
 @UsesPermissions(
         permissionNames = "android.permission.ACTION_MANAGE_OVERLAY_PERMISSION,android.permission.SYSTEM_ALERT_WINDOW")
 @SuppressWarnings("deprecation")
+  @Extension
+        
 @SimpleObject(external = true)
 
 public class FloatingView extends AndroidNonvisibleComponent
