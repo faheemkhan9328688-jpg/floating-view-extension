@@ -353,7 +353,8 @@ public class FloatingView extends AndroidNonvisibleComponent
     @Override
     public void resultReturned(int requestCode, int resultCode, Intent data) {
 
-        if (requestCode == REQUEST_CODE_DRAW_OVERLAY_PERMISSION) {
+        if (requestCode == this.requestCode) {
+                 
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
                     && Settings.canDrawOverlays(context)) {
                 showFloatView();
