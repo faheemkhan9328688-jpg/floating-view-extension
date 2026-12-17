@@ -48,7 +48,8 @@ import com.google.appinventor.components.runtime.util.YailList;
         iconName = "aiwebres/icon.png",
         helpUrl = "https://github.com/jarlisson2/FloatingViewAIX")
 @UsesPermissions(
-        permissionNames = "android.permission.ACTION_MANAGE_OVERLAY_PERMISSION,android.permission.SYSTEM_ALERT_WINDOW")
+        permissionNames = "android.permission.SYSTEM_ALERT_WINDOW")
+        
 @SuppressWarnings("deprecation")
   @Extension
         
