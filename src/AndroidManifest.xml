@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.faheemkhan9328688.floatingview">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.jdl.FloatingView">
+
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
 
     <application>
         <!-- You can use any manifest tag that goes inside the <application> tag -->
@@ -11,3 +13,4 @@
     <!-- <queries> ... </queries> -->
 
 </manifest>
+
