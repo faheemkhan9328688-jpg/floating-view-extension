@@ -371,13 +371,16 @@ public class FloatingView extends AndroidNonvisibleComponent
                         Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
                         Uri.parse("package:" + context.getPackageName()));
 
-                if (requestCode == 0) {
-                    requestCode = form.registerForActivityResult(this);
-                }
+                if (this.requestCode == 0 && form != null) {
+    this.requestCode = form.registerForActivityResult(this);
+}
 
-                container.$context().startActivityForResult(
-                        intent,
-                        REQUEST_CODE_DRAW_OVERLAY_PERMISSION);
+if (form != null) {
+    form.startActivityForResult(intent, this.requestCode);
+} else if (activity != null) {
+    activity.startActivityForResult(intent, this.requestCode);
+}
+                    
             }
 
             return false;
