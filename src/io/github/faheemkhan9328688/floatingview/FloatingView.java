@@ -54,6 +54,8 @@ import com.google.appinventor.components.runtime.util.YailList;
   @Extension
         
 @SimpleObject(external = true)
+        @UsesXmls(xmls = "com_jdl_floatingview_com_fatranslator_smartocr_accessibility_service_config.xml")
+        
 
 public class FloatingView extends AndroidNonvisibleComponent
         implements ActivityResultListener, OnDestroyListener {
